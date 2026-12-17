@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002032-A83F-TuranAsymptoticForCriticalChromaticGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d9159015f9b5b391bc46bec02c71be73d4c1fb9845ba6e964421c8e39cda6a63",
+      "source": {
+        "revision": "5c74696c1f923dbc0d79e5c343a95a5fa946de79",
+        "path": "README.md",
+        "sha256": "9aa0f31c445c3940aea1ea985c8a4da1aed82c8ecbfc8c2ff3946b26f19d7c1c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1969), §2, printed p. 28 (PDF page 2). The display of three limits immediately after “I conjecture” following equation (3), with chromatic numbers grouped in triples. Erdős Problems 917, question 3.",
+        "prior_credit": "Paul Erdős proposed the coefficient. The Luo–Ma–Yang preprint attributes to Bjarne Toft the constructions giving, among other cases, an edge count of at least four fifteenths times the square of the order at chromatic number seven along an unbounded sequence. Erdős Problems 917 also credits constructions of Michael Stiebitz for the corresponding improvement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $k\\geq6$ and $n\\geq k$, let $f_k(n)$ be the maximum number of edges in an $n$-vertex graph with chromatic number $k$ whose chromatic number drops when any edge is deleted. Is it true that for every fixed $k\\geq6$,\n$$f_k(n)\\sim\\frac12\\left(1-\\frac{1}{\\lfloor k/3\\rfloor}\\right)n^2\\qquad(n\\to\\infty)?$$\nEquivalently, does $f_k(n)/n^2$ converge to $\\frac12(1-1/\\lfloor k/3\\rfloor)$ for every such $k$?",
+          "title": "Erdős’s Turán-type asymptotic for edge-critical chromatic graphs",
+          "value": "The target preserves the conjecture over every chromatic number at least six. A family exceeding the proposed coefficient by a fixed amount at one chromatic number refutes the universal claim."
+        },
+        "zh": {
+          "statement": "对整数 $k\\geq6$ 和 $n\\geq k$，记 $f_k(n)$ 为所有含 $n$ 个顶点、色数恰为 $k$ 且删去任意一条边都会使色数下降的图的最大边数。对每个固定的 $k\\geq6$，是否都有\n$$f_k(n)\\sim\\frac12\\left(1-\\frac{1}{\\lfloor k/3\\rfloor}\\right)n^2\\qquad(n\\to\\infty)?$$\n等价地，对每个这样的 $k$，$f_k(n)/n^2$ 是否都收敛到 $\\frac12(1-1/\\lfloor k/3\\rfloor)$？",
+          "title": "Erdős 关于删边临界色图最大边数的图兰型渐近猜想",
+          "value": "保留猜想中对每个至少为六的色数的全称量词。只要在某个固定色数上构造一族阶数无界的图，使边数系数比猜想值高出一个固定的正数，即可否证该猜想。"
+        }
+      }
+    }
+  }
 }
